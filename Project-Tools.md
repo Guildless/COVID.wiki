@@ -1,32 +1,30 @@
-# Project Tools
-
-## Tabs
-### Viewport
-#### Debug Views
-##### **Vertex Color**
+# Tabs
+## Viewport
+### Debug Views
+#### **Vertex Color**
 
 Allows to preview vertex color from meshes split in different filters: 
 (Red, Green, Blue, Alpha, RGB, RGBA)
 
-##### **Material Color**
+#### **Material Color**
 
 Allows to preview the material's base color channel values split in different filters: 
 (Red, Green, Blue, Alpha, RGB)
 
-##### **Mesh Wireframe**
+#### **Mesh Wireframe**
 
 Allows to preview mesh wireframe.
 
-##### **Parameter Channels**
+#### **Parameter Channels**
 
 Preview a parameter on the mesh's base color, available preview modes are: 
 (Metallic, Specular, Roughness and Opacity)
 
-##### **Preview UV**
+#### **Preview UV**
 
 Allows to preview mesh's UV.
 
-##### **Preview Info**
+#### **Preview Info**
 
 Allows to preview info based on the mesh's many properties like: 
 (Scale, Orientation, Position, Distance, Vertex Position, Vertex Normal, Slope, SLope Info)
