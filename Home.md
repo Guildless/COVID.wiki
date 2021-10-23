@@ -1,3 +1,2 @@
 Welcome to the COVID wiki!
-
-[Sidebar](https://github.com/Guildless/COVID/wiki/_Sidebar)
+Use the sidebar to navigate the pages!
