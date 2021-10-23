@@ -1,4 +1,4 @@
-# Project Wiki Links
+# Project Sidebar
 
 [**Home**](https://github.com/Guildless/COVID/wiki)
 
