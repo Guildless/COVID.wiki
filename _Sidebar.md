@@ -1,4 +1,7 @@
-# Project Wiki
+# Project Wiki Links
+
+[**Home**](https://github.com/Guildless/COVID/wiki)
+
 [Tools](https://github.com/Guildless/COVID/wiki/Tools)
 
 [Gameplay](https://github.com/Guildless/COVID/wiki/Gameplay)
