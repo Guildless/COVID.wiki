@@ -1,5 +1,5 @@
 # Tabs
-## Viewport ## Camera
+## Viewport
 ### Debug Views
 #### **Vertex Color**
 
@@ -31,6 +31,19 @@ Allows to preview info based on the mesh's many properties like:
 Advanced parameters allows to adjust the text scale and the position of the text. The middle circle allows to reset the text position offset.
 
 ***
-
+## Weather
 
 ***
+## Submit
+
+***
+## Actors
+
+***
+## Assets
+
+***
+## Camera
+
+***
+## Options
