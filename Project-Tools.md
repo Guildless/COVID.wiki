@@ -1,5 +1,5 @@
 # Tabs
-## Viewport
+## Viewport ## Camera
 ### Debug Views
 #### **Vertex Color**
 
@@ -29,3 +29,8 @@ Allows to preview mesh's UV.
 Allows to preview info based on the mesh's many properties like: 
 (Scale, Orientation, Position, Distance, Vertex Position, Vertex Normal, Slope, SLope Info)
 Advanced parameters allows to adjust the text scale and the position of the text. The middle circle allows to reset the text position offset.
+
+***
+
+
+***
